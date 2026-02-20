@@ -123,6 +123,7 @@ exports.login = async (req, res) => {
 // Get user profile
 exports.getProfile = async (req, res) => {
   try {
+    console.log("Fetching profile for user ID:", req.user.id);
     const user = await User.findByPk(req.user.id, {
       attributes: { exclude: ["password"] },
     });

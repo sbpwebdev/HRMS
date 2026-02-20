@@ -88,8 +88,8 @@ This system helps organizations efficiently manage employees, track attendance, 
 
     🛠️  1️⃣ Clone the Repository   
  bash
-git clone https://github.com/Sivaroyal007/HRMS.git
-cd employee-management
+git clone https://github.com/sbpwebdev/HRMS.git
+cd hrms
  
 
     🛠️  2️⃣ Backend Setup (Node.js + MySQL)   
@@ -123,10 +123,6 @@ npm start
 
  
 
-   🎥  Demo   
-[![Watch Demo](https://img.youtube.com/vi/YOUR_VIDEO_ID/maxresdefault.jpg)](https://youtu.be/YOUR_VIDEO_ID)  
-📌 *Click the image to watch the demo video*  
-
  
 
    📌  API Endpoints (Backend)   
@@ -149,24 +145,6 @@ npm start
 ✔ Payroll integration  
 ✔ Notifications & email alerts  
 ✔ Mobile app version  
+✔ Payslip generation  
 
  
-
-   🤝  Contribution   
-
-🚀 Want to improve this project?  Fork the repo, create a new branch, and submit a pull request!   
-
- 
-
-   📞  Contact   
-
-💼  Name:   Siva Sai Royal   
-📧  Email:  [sivaroyal423@gmail.com](mailto:sivaroyal423@gmail.com)  
-📞  Phone:  `+91 82967349`  
-🔗  LinkedIn:  [Siva Sai Royal](https://www.linkedin.com/in/sivasai-royal/)  
-
- 
-
-💡  If you find this project useful, don’t forget to ⭐ the repository!   
-
- ️⃣   NodeJS  ReactJS  MySQL  EmployeeManagement  HRTech  SoftwareDevelopment  WebApp   

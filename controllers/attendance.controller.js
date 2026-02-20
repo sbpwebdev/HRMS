@@ -90,21 +90,21 @@ exports.checkOut = async (req, res) => {
 
         let times = attendance.times ? JSON.parse(attendance.times) : [];
 
-        if (times.length === 0 || times[times.length - 1].checkOut !== null) {
-            return res.status(400).json({ message: 'Cannot check out without checking in first.' });
-        }
+        // if (times.length === 0 || times[times.length - 1].checkOut !== null) {
+        //     return res.status(400).json({ message: 'Cannot check out without checking in first.' });
+        // }
 
         // Update last check-in entry with check-out time
         times[times.length - 1].checkOut = new Date().toISOString();
 
         // Calculate total worked hours
-        let totalHours = times.reduce((sum, entry) => {
-            if (entry.checkIn && entry.checkOut) {
-                return sum + ((new Date(entry.checkOut) - new Date(entry.checkIn)) / (1000 * 60 * 60));
-            }
-            return sum;
-        }, 0);
-
+        // let totalHours = times.reduce((sum, entry) => {
+        //     if (entry.checkIn && entry.checkOut) {
+        //         return sum + ((new Date(entry.checkOut) - new Date(entry.checkIn)) / (1000 * 60 * 60));
+        //     }
+        //     return sum;
+        // }, 0);
+        let totalHours = 0;
         // Update attendance record
         await Attendance.update(
             {
