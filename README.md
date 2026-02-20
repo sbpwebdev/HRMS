@@ -4,23 +4,6 @@
 A  full-stack Employee Management System  built using  Node.js, MySQL, and React .  
 This system helps organizations efficiently manage employees, track attendance, handle leave requests, schedule shifts, and perform various  HR operations .  
 
- 
-
-   🎨  Screenshots & Flow Diagram   
-
-    🔹  System Flow Diagram   
-    ![image](https://github.com/user-attachments/assets/c733ec5a-8c04-4469-95ca-7ca2e1793d45)
-
- 
-    🔹  Login Screen  
-    ![image](https://github.com/user-attachments/assets/c545632a-1745-45fa-ade5-8b675ba6d72d)
-
- 
-    🔹  Admin Dashboard   
-    ![image](https://github.com/user-attachments/assets/9c2dc05f-fc1c-4470-bb4a-4a0bc375d9f2)
-
- 
- 
 
    🚀  Key Features   
 
@@ -90,11 +73,11 @@ This system helps organizations efficiently manage employees, track attendance, 
  bash
 git clone https://github.com/sbpwebdev/HRMS.git
 cd hrms
- 
+ npm install
 
     🛠️  2️⃣ Backend Setup (Node.js + MySQL)   
  bash
-cd backend
+cd admin
 npm install
  
 - Create a `.env` file in the `backend` directory and add:  
@@ -102,14 +85,14 @@ npm install
   DB_HOST=your_mysql_host
   DB_USER=your_mysql_user
   DB_PASSWORD=your_mysql_password
-  DB_NAME=employee_management
+  DB_NAME=hrms
   JWT_SECRET=your_secret_key
    
 - Run migrations to set up the database:
    bash
   node setupDatabase.js
    
-- Start the backend server:
+- Start both server:
    bash
   npm start
    
