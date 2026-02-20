@@ -104,7 +104,7 @@ npm install
 npm start
  
 
- 
+ Import hrms.sql mysql db file in phpmyadmin.
 
  
 
